@@ -45,11 +45,11 @@ Key challenges addressed:
 
 | Problem | Description |
 |--------|-------------|
-| 🔴 Low Customer Retention | Difficulty retaining existing customers |
-| 📦 Product Demand Understanding | Unclear which products drive demand |
-| 👥 Customer Segmentation | No structured segmentation of customer base |
-| 📅 Seasonal Demand Variation | Sales fluctuations across seasons untracked |
-| 💳 Payment Behaviour Insights | Payment method preferences not leveraged |
+|  Low Customer Retention | Difficulty retaining existing customers |
+|  Product Demand Understanding | Unclear which products drive demand |
+|  Customer Segmentation | No structured segmentation of customer base |
+|  Seasonal Demand Variation | Sales fluctuations across seasons untracked |
+|  Payment Behaviour Insights | Payment method preferences not leveraged |
 
 ---
 
@@ -57,12 +57,12 @@ Key challenges addressed:
 
 The goal of this project is to answer key business questions such as:
 
-- 🛒 Which product categories generate the highest revenue?
-- 💰 Do discounts increase customer spending?
-- 👥 Which customer segments contribute the most revenue?
-- 🔔 Are subscription programs effective?
-- 🎂 How does customer age impact purchasing behavior?
-- ⭐ Which products receive the best and worst customer ratings?
+-  Which product categories generate the highest revenue?
+-  Do discounts increase customer spending?
+-  Which customer segments contribute the most revenue?
+-  Are subscription programs effective?
+-  How does customer age impact purchasing behavior?
+-  Which products receive the best and worst customer ratings?
 
 ---
 
@@ -115,7 +115,7 @@ Customer-Behaviour-Analysis/
 │
 ├── README.md
 ├── .gitignore
-├── requirements.txt
+├── requirements.tx
 │
 ├── dataset/                          # Raw csv dataset
 │   ├── raw_customer_data.csv
@@ -260,7 +260,8 @@ The **Power BI Dashboard** provides an interactive view of:
 - 📅 Seasonal Purchase Trends
 - ⭐ Product Rating Analysis
 
-![Customer Behaviour Dashboard](images/dashboard.png)
+![Customer Behaviour Dashboard](images/dashboard1.png)
+![Customer Behaviour Dashboard](images/dashboard2.png)
 
 ---
 
@@ -345,23 +346,26 @@ Based on the analysis, the following actions are recommended:
 
 | # | Recommendation |
 |---|----------------|
-| 1 | 🎯 **Target 51+ age group** with premium product campaigns |
-| 2 | 🔔 **Expand subscription programs** — subscribers spend significantly more |
-| 3 | 💰 **Use strategic discounts** — discount receivers spend more on average |
-| 4 | ⭐ **Improve Electronics quality/service** — high revenue but low ratings signal risk |
-| 5 | 🔁 **Invest in loyalty programs** — loyal customers are the largest and most valuable segment |
-| 6 | 📅 **Optimize seasonal marketing** — align campaigns with peak purchase seasons |
-| 7 | 📦 **Promote high-rated products** — leverage strong ratings in Clothing & Accessories |
+| 1 |  **Target 51+ age group** with premium product campaigns |
+| 2 |  **Expand subscription programs** — subscribers spend significantly more |
+| 3 |  **Use strategic discounts** — discount receivers spend more on average |
+| 4 |  **Improve Electronics quality/service** — high revenue but low ratings signal risk |
+| 5 |  **Invest in loyalty programs** — loyal customers are the largest and most valuable segment |
+| 6 |  **Optimize seasonal marketing** — align campaigns with peak purchase seasons |
+| 7 |  **Promote high-rated products** — leverage strong ratings in Clothing & Accessories |
 
 ---
 
-## Author & Contact
+## Author 
 
 **Rohit Raja**
 
-📧 Email: [rohitkhan0735@gmail.com](mailto:rohitkhan0735@gmail.com)
-🔗 LinkedIn: [linkedin.com/in/rohitraja/01](https://www.linkedin.com/in/rohitraja/01/)
-🔗 
----
+## Contact
+
+📧 Email: rohitkhan0735@gmail.com
+
+🔗 LinkedIn: https://www.linkedin.com/in/rohitraja01/
+
+🔗 GitHub: https://github.com/rohitraja01
 
 > ⭐ If you found this project helpful, consider giving it a star on GitHub!
