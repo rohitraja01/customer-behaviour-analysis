@@ -113,27 +113,28 @@ The goal of this project is to answer key business questions such as:
 ```
 Customer-Behaviour-Analysis/
 │
-├── README.md
-├── .gitignore
-├── requirements.tx
+├── dataset/
+│   └── raw_customer_data.csv
 │
-├── dataset/                          # Raw csv dataset
-│   ├── raw_customer_data.csv
-│
-├── notebooks/                     # Jupyter notebooks
-│   └── customer_behaviour_analysis.ipynb
-│
-├── scripts/                       # Python scripts
-│   ├── ingestion_db.py            # Load data to PostgreSQL
-│
-├── sql/                           # SQL queries
-│   └── business_queries.sql
-│
-├── dashboard/                     # Power BI dashboard file
+├── dashboard/
 │   └── Customer_Behaviour_Dashboard.pbix
 │
-└── images/                        # Dashboard screenshots
-    └── dashboard.png
+├── images/
+│   └── dashboard.png
+│
+├── notebooks/
+│   └── customer_behaviour_analysis.ipynb
+│
+├── scripts/
+│   └── ingestion_db.py
+│
+├── sql/
+│   └── business_queries.sql
+│
+├── .gitignore
+├── README.md
+│
+└── Report-Customer Behaviour Analysis.pdf
 ```
 
 ---
@@ -260,8 +261,8 @@ The **Power BI Dashboard** provides an interactive view of:
 - 📅 Seasonal Purchase Trends
 - ⭐ Product Rating Analysis
 
-![Customer Behaviour Dashboard](images/dashboard1.png)
-![Customer Behaviour Dashboard](images/dashboard2.png)
+![Customer Behaviour Dashboard](images/dashboard1.jpg)
+![Customer Behaviour Dashboard](images/dashboard2.jpg)
 
 ---
 
